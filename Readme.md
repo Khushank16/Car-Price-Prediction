@@ -84,7 +84,7 @@ streamlit run app.py
 
 ## 🌐 Live Demo
 
-[Click here to try ](car-price-prediction-qr7f6nqwxvayb5jy7lnvyx)
+[Click here to try ](https://car-price-prediction-qr7f6nqwxvayb5jy7lnvyx.streamlit.app/)
 
 ## 👨‍💻 Author
 
